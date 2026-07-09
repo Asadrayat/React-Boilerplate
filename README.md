@@ -53,3 +53,4 @@ Each component folder contains exactly a `.jsx` and a `.css` file, uses
 BEM-style class names, and pulls every visual value from
 `variables.css` — see `CLAUDE.md` for the full component contract before
 adding new ones.
+# React-Boilerplate
