@@ -1,0 +1,17 @@
+.slider {
+  --swiper-navigation-color: var(--color-primary);
+  --swiper-navigation-size: 20px;
+  --swiper-pagination-color: var(--color-primary);
+  --swiper-pagination-bullet-inactive-color: var(--color-border);
+  --swiper-pagination-bullet-inactive-opacity: 1;
+
+  width: 100%;
+  padding-bottom: var(--space-6);
+}
+
+.slider__slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: auto;
+}
